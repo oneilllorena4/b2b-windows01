@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&family=Spline+Sans+Mono:wght@400;500&display=swap" />
+  <style>
+    * { margin:0; box-sizing:border-box; }
+    body { width:1200px; height:630px; overflow:hidden; position:relative;
+      font-family:"Hanken Grotesk",system-ui,sans-serif; color:oklch(0.235 0.02 262);
+      background:
+        radial-gradient(80% 70% at 92% -10%, oklch(0.60 0.145 159 / 0.12), transparent 60%),
+        oklch(0.985 0.003 230);
+    }
+    .grid { position:absolute; inset:0; opacity:0.6;
+      background-image:
+        linear-gradient(oklch(0.905 0.004 245) 1px, transparent 1px),
+        linear-gradient(90deg, oklch(0.905 0.004 245) 1px, transparent 1px);
+      background-size:60px 60px; -webkit-mask:linear-gradient(180deg,#000,transparent 70%); }
+    .wrap { position:relative; padding:74px 84px; height:100%; display:flex; flex-direction:column; }
+    .brand { display:flex; align-items:center; gap:14px; }
+    .brand__word { font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:36px; letter-spacing:-0.03em; }
+    .kick { font-family:"Spline Sans Mono",monospace; font-size:19px; letter-spacing:0.05em; text-transform:uppercase; color:oklch(0.435 0.016 262); margin-top:56px; display:flex; align-items:center; gap:12px; }
+    .dot { width:11px; height:11px; border-radius:50%; background:oklch(0.60 0.145 159); box-shadow:0 0 0 5px oklch(0.60 0.145 159 / 0.15); display:inline-block; }
+    h1 { font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:82px; line-height:0.98; letter-spacing:-0.035em; margin:20px 0 24px; max-width:16ch; }
+    h1 em { font-style:normal; color:oklch(0.44 0.12 162); }
+    .sub { font-size:27px; color:oklch(0.435 0.016 262); max-width:30ch; line-height:1.4; }
+    .foot { margin-top:auto; display:flex; gap:26px; align-items:center; font-family:"Spline Sans Mono",monospace; font-size:19px; color:oklch(0.44 0.12 162); }
+    .foot .tick { display:flex; align-items:center; gap:9px; color:oklch(0.235 0.02 262); }
+    .chk { width:20px; height:20px; border-radius:50%; background:oklch(0.60 0.145 159 / 0.12); box-shadow:inset 0 0 0 1px oklch(0.60 0.145 159 / 0.35); position:relative; }
+    .chk::after { content:""; position:absolute; left:7px; top:5px; width:4px; height:9px; border:solid oklch(0.44 0.12 162); border-width:0 2.5px 2.5px 0; transform:rotate(40deg); }
+  </style>
+</head>
+<body>
+  <div class="grid"></div>
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 32 32" width="42" height="42">
+        <rect width="32" height="32" rx="8" fill="#177a5b"/>
+        <path d="M5.5 17 H9 l1.8 -4 2.6 7.4 2 -6.4 1.4 3 H21 l1.9 2.4 4.4 -6.2" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span class="brand__word">Patchwell</span>
+    </div>
+    <p class="kick"><span class="dot"></span> Independent IT provider · B2B</p>
+    <h1>Keep Windows <em>patched.</em> Keep working.</h1>
+    <p class="sub">Windows fix subscription &amp; genuine business license trading. Email or call.</p>
+    <div class="foot">
+      <span class="tick"><span class="chk"></span> Updates</span>
+      <span class="tick"><span class="chk"></span> Activation</span>
+      <span class="tick"><span class="chk"></span> Boot</span>
+      <span class="tick"><span class="chk"></span> Licensing</span>
+    </div>
+  </div>
+</body>
+</html>
